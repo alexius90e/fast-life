@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Title</title>
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <script src="./js/swiper-bundle.min.js" defer></script>
+    <script src="./js/index.js" defer></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container"></div>
+    </header>
+
+    <main class="main">
+      <div class="event-details">
+        <div class="container">
+          <div class="event-details__breadcrumbs">
+            <div class="breadcrumbs">
+              <a class="breadcrumbs__link" href="#">Главная</a>
+              <a class="breadcrumbs__link" href="#">Расписание</a>
+              <a class="breadcrumbs__link" href="#">Москва</a>
+              <span class="breadcrumbs__current">Старшая группа</span>
+            </div>
+          </div>
+
+          <div class="event-details__wrapper">
+            <h2 class="event-details__title">Православный Speed Dating</h2>
+
+            <div class="event-details__info">
+              <div class="event-details__info-date">
+                <div class="event-details__info-date-title">02 января</div>
+                <div class="event-details__info-date-value">Пятница, 20:00</div>
+              </div>
+
+              <div class="event-details__info-location">
+                <div class="event-details__info-location-title">
+                  Ресторан «IL Патио»
+                  <a class="event-details__info-location-title-link" href="#">На карте</a>
+                </div>
+                <div class="event-details__info-location-value">
+                  м. Технопарк, просп. Андропова,1, этаж 1
+                </div>
+              </div>
+            </div>
+
+            <div class="event-details__slider">
+              <div class="swiper">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <figure class="event-details__slider-item">
+                      <img
+                        class="event-details__slider-item-image"
+                        src="./assets/slide.jpg"
+                        alt="slide"
+                      />
+                    </figure>
+                  </div>
+                  <div class="swiper-slide">
+                    <figure class="event-details__slider-item">
+                      <img
+                        class="event-details__slider-item-image"
+                        src="./assets/slide.jpg"
+                        alt="slide"
+                      />
+                    </figure>
+                  </div>
+                  <div class="swiper-slide">
+                    <figure class="event-details__slider-item">
+                      <img
+                        class="event-details__slider-item-image"
+                        src="./assets/slide.jpg"
+                        alt="slide"
+                      />
+                    </figure>
+                  </div>
+                </div>
+
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+              </div>
+            </div>
+
+            <div class="event-details__signup">
+              <div class="event-details__signup-inner">
+                <h3 class="event-details__signup-title">Запишитесь в 1 клик!</h3>
+
+                <div class="event-details__signup-description">Православный Speed Dating</div>
+                <div class="event-details__signup-price">1 699 руб.</div>
+
+                <div class="event-details__signup-disclaimer">При оплате сейчас</div>
+
+                <div class="event-details__signup-promotion">
+                  <div class="event-details__signup-promotion-item">
+                    <div class="event-details__signup-promotion-item-text">Акция для девушек:</div>
+                    <div class="event-details__signup-promotion-item-price">1 199 руб.</div>
+                  </div>
+                  <div class="event-details__signup-promotion-item">
+                    <div class="event-details__signup-promotion-item-text">Акция для мужчин:</div>
+                    <div class="event-details__signup-promotion-item-price">1 199 руб.</div>
+                  </div>
+                </div>
+
+                <div class="event-details__signup-guests">👩🏻 20-40 лет, 👨🏻 25-45 лет</div>
+
+                <div class="event-details__signup-spots">Осталось 2 места только для девушек</div>
+
+                <form class="event-details__signup-form">
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <input
+                      class="event-details__signup-form-input"
+                      name="name"
+                      type="text"
+                      placeholder="Имя"
+                      required
+                    />
+                  </fieldset>
+
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <input
+                      class="event-details__signup-form-input"
+                      name="phone"
+                      type="text"
+                      placeholder="Телефон"
+                      required
+                    />
+                  </fieldset>
+
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <input
+                      class="event-details__signup-form-input"
+                      name="email"
+                      type="text"
+                      placeholder="Email"
+                      required
+                    />
+                  </fieldset>
+
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <input
+                      class="event-details__signup-form-input"
+                      name="age"
+                      type="text"
+                      placeholder="Возраст"
+                      required
+                    />
+                  </fieldset>
+
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <div class="event-details__signup-form-sex">
+                      <div class="event-details__signup-form-sex-title">Ваш пол</div>
+                      <div class="event-details__signup-form-sex-controls">
+                        <label class="event-details__signup-form-sex-control">
+                          <input
+                            class="event-details__signup-form-sex-control-input"
+                            type="radio"
+                            name="sex"
+                            value="Муж."
+                            required
+                          />
+                          <span class="event-details__signup-form-sex-control-indicator"></span>
+                          <span class="event-details__signup-form-sex-control-text">Муж.</span>
+                        </label>
+                        <label  class="event-details__signup-form-sex-control">
+                          <input
+                            class="event-details__signup-form-sex-control-input"
+                            type="radio"
+                            name="sex"
+                            value="Жен."
+                            required
+                          />
+                          <span class="event-details__signup-form-sex-control-indicator"></span>
+                          <span class="event-details__signup-form-sex-control-text">Жен.</span>
+                        </label>
+                      </div>
+                    </div>
+                  </fieldset>
+
+                  <div class="event-details__signup-form-disclaimer">
+                    Мы можем попросить у вас документ, подтверждающий возраст.
+                  </div>
+
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <button class="event-details__signup-form-submit">Получить приглашение</button>
+                  </fieldset>
+
+                  <fieldset class="event-details__signup-form-fieldset">
+                    <label class="event-details__signup-form-checkbox">
+                      <input
+                        class="event-details__signup-form-checkbox-input"
+                        name="agreement"
+                        type="checkbox"
+                        required
+                      />
+                      <span class="event-details__signup-form-checkbox-indicator"></span>
+                      <div class="event-details__signup-form-checkbox-text">
+                        Я ознакомился и согласен с
+                        <a class="event-details__signup-form-checkbox-text-link" href="#">
+                          Политикой конфиденциальности
+                        </a>
+                        ,
+                        <a class="event-details__signup-form-checkbox-text-link" href="#">
+                          Публичной офертой
+                        </a>
+                        и
+                        <a class="event-details__signup-form-checkbox-text-link" href="#">
+                          Правилами участия в мероприятиях
+                        </a>
+                        .
+                      </div>
+                    </label>
+                  </fieldset>
+                </form>
+              </div>
+            </div>
+
+            <div class="event-details__block">
+              <h3 class="event-details__block-title">О ресторане</h3>
+              <ul class="event-details__block-list">
+                <li class="event-details__block-list-item">
+                  отдельный изолированный зал для участников FastLife
+                </li>
+                <li class="event-details__block-list-item">5 минут от м. Технопарк</li>
+              </ul>
+            </div>
+
+            <div class="event-details__block">
+              <h3 class="event-details__block-title">Dress-code</h3>
+              <p class="event-details__block-paragraph">
+                Отсутствие спортивной одежды, пляжных шорт и т.п <br />
+                Погрузитесь в атмосферу новых знакомств и возможно, именно здесь вы встретите свою
+                судьбу!
+              </p>
+            </div>
+
+            <div class="event-details__block">
+              <h3 class="event-details__block-title">Как добраться</h3>
+              <p class="event-details__block-paragraph">
+                Выход из м. Технопарк. №7. Выйдя из метро поверните направо в сторону парковки,
+                пройдите через него и поверните направо в сторону аллеи. На алее двигайтесь ко входу
+                в Остров мечты. Пройдите внутрь, двигайтесь по правой стороне до карусели, напротив
+                вход в ресторан.
+              </p>
+              <p class="event-details__block-paragraph">
+                Для участия в мероприятии обязательна предварительная запись по телефону +7 (495)
+                151-00-25 или на сайте. Количество мест на каждое мероприятие ограничено.
+              </p>
+
+              <div class="event-details__block-location">
+                <div class="event-details__block-location-map">
+                  <iframe
+                    class="event-details__block-location-map-iframe"
+                    src="https://yandex.by/map-widget/v1/?ll=37.667896%2C55.774755&mode=whatshere&whatshere%5Bpoint%5D=37.667896%2C55.774755&whatshere%5Bzoom%5D=17&z=16"
+                    width="560"
+                    height="400"
+                    frameborder="0"
+                    allowfullscreen="true"
+                  ></iframe>
+                </div>
+
+                <div class="event-details__block-location-route">
+                  <div class="event-details__block-location-route-title">Построить маршрут:</div>
+
+                  <div class="event-details__block-location-route-details">
+                    <button class="event-details__block-location-route-details-button">
+                      <img
+                        class="event-details__block-location-route-details-button-icon"
+                        src="./assets/ya-navigator.svg"
+                        alt="icon"
+                      />
+                      <span class="event-details__block-location-route-details-button-text">
+                        Яндекс Навигатор
+                      </span>
+                    </button>
+                    <button class="event-details__block-location-route-details-button">
+                      <img
+                        class="event-details__block-location-route-details-button-icon"
+                        src="./assets/ya-maps.svg"
+                        alt="icon"
+                      />
+                      <span class="event-details__block-location-route-details-button-text">
+                        Яндекс Карты
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="event-details__block">
+              <h3 class="event-details__block-title">Как проходит</h3>
+
+              <div class="event-details__steps">
+                <div class="event-details__steps-item">
+                  <div class="event-details__steps-item-id">1</div>
+                  <div class="event-details__steps-item-title">Регистрация и первый шаг</div>
+                  <div class="event-details__steps-item-text">
+                    Ведущий встречает вас у входа, проверяет документы и билет на мероприятие. Затем
+                    вы получаете бейдж с номером и карту симпатий, после чего вас приглашают занять
+                    место за уютным столиком.
+                  </div>
+                </div>
+
+                <div class="event-details__steps-item">
+                  <div class="event-details__steps-item-id">2</div>
+                  <div class="event-details__steps-item-title">Время для общения</div>
+                  <div class="event-details__steps-item-text">
+                    Каждой паре отводится около 5 минут для знакомства. Звучит сигнал мужчины
+                    перемещаются к соседнему столику, а девушки остаются на своих местах, готовясь к
+                    следующей встрече.
+                  </div>
+                </div>
+
+                <div class="event-details__steps-item">
+                  <div class="event-details__steps-item-id">3</div>
+                  <div class="event-details__steps-item-title">
+                    Добро пожаловать на вечеринку свиданий
+                  </div>
+                  <div class="event-details__steps-item-text">
+                    В течение вечера у вас есть возможность заполнять карту симпатий, отмечая тех
+                    участников, которые вам понравились, и оставляя свои комментарии. Это отличный
+                    способ запомнить впечатления о каждом знакомстве!
+                  </div>
+                </div>
+
+                <div class="event-details__steps-item">
+                  <div class="event-details__steps-item-id">4</div>
+                  <div class="event-details__steps-item-title">
+                    Подведение <br />
+                    итогов
+                  </div>
+                  <div class="event-details__steps-item-text">
+                    После завершения мероприятия все карты симпатий собираются и анализируются на
+                    наличие взаимных интересов. Результаты будут отправлены вам на почту на
+                    следующий день - не забудьте проверить!
+                  </div>
+                </div>
+
+                <div class="event-details__steps-item">
+                  <div class="event-details__steps-item-id">5</div>
+                  <div class="event-details__steps-item-title">Обратная связь</div>
+                  <div class="event-details__steps-item-text">
+                    Получив результаты, вы можете узнать, что о вас думают другие участники. Для
+                    этого просто заполните форму по ссылке:
+                    <a href="https://fastlife.su/oplata/review.php">
+                      https://fastlife.su/oplata/review.php
+                    </a>
+                    паре отводится около 5 минут для знакомства. Звучит сигнал мужчины перемещаются
+                    к соседнему столику, а девушки остаются на своих местах, готовясь к следующей
+                    встрече.
+                  </div>
+                </div>
+
+                <div class="event-details__steps-item">
+                  <div class="event-details__steps-item-id">6</div>
+                  <div class="event-details__steps-item-title">Не упустите шанс</div>
+                  <div class="event-details__steps-item-text">
+                    Обязательно свяжитесь с вашей симпатией по номеру телефона, указанному в письме
+                    с результатами. Вы уже сделали первый шаг навстречу друг другу — не упустите
+                    возможность продолжить общение!
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container"></div>
+    </footer>
+  </body>
+</html>
