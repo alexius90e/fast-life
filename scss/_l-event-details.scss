@@ -1,6 +1,10 @@
 .event-details {
   padding: 140px 0 0;
 
+  @include laptop {
+    padding-top: 90px;
+  }
+
   &__breadcrumbs {
     margin: 0 0 62px;
 
@@ -83,6 +87,9 @@
     }
 
     &-promotion {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
       margin: 5px 0 0;
 
       &-item {

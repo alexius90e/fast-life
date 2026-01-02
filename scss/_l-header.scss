@@ -1,2 +1,240 @@
 .header {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+
+  @include laptop {
+    top: 20px;
+  }
+
+  &::before {
+    @include laptop {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      background-color: #272525;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity ease-out 0.2s;
+    }
+  }
+
+  &.active {
+    &::before {
+      @include laptop {
+        pointer-events: all;
+        opacity: 0.25;
+      }
+    }
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+
+    @include desktop {
+      gap: 30px;
+    }
+  }
+
+  &__logo {
+    flex: 0 0 auto;
+
+    &-link {
+      &-image {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+    }
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1 1 auto;
+    gap: 30px;
+    border-radius: 20px;
+
+    @include laptop {
+      position: absolute;
+      top: 0;
+      right: 20px;
+      z-index: 999;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+      min-height: 492px;
+      max-width: calc(100% - 40px);
+      width: 300px;
+      padding: 30px;
+      box-sizing: border-box;
+      background-color: #ffffff;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity ease-out 0.2s;
+    }
+
+    @include mobile {
+      right: 10px;
+      max-width: calc(100% - 20px);
+    }
+
+    &-close {
+      display: none;
+
+      @include laptop {
+        position: absolute;
+        top: 0;
+        right: 0;
+        display: block;
+        width: 50px;
+        aspect-ratio: 1;
+        padding: 0;
+        border: none;
+        border-radius: 50px;
+        background: url(../assets/close.svg) center / 20px no-repeat;
+        cursor: pointer;
+      }
+    }
+
+    &-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      flex: 0 1 506px;
+      gap: 8px 16px;
+
+      @include laptop {
+        flex: 0 1 auto;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      &-link {
+        flex: 0 0 auto;
+        font-weight: 400;
+        font-size: 16px;
+        color: #272525;
+        transition: color ease-out 0.2s;
+
+        &:hover {
+          color: #ff2c33;
+        }
+      }
+    }
+
+    &-callback {
+      display: flex;
+      align-items: center;
+      flex: 0 0 auto;
+      gap: 10px;
+
+      @include laptop {
+        flex-direction: column;
+        padding: 10px 0 0;
+      }
+
+      &-button,
+      &-link {
+        display: inline-block;
+        padding: 13px 25px;
+        box-sizing: border-box;
+        font-weight: 600;
+        font-size: 16px;
+        text-align: center;
+        border: 1px solid rgba(39, 37, 37, 0.25);
+        border-radius: 50px;
+        transition-property: color, border-color, background-color;
+        transition-timing-function: ease-out;
+        transition-duration: 0.2s;
+
+        @include laptop {
+          max-width: 240px;
+          width: 100%;
+          padding: 10px 25px;
+        }
+      }
+
+      &-button {
+        color: #ffffff;
+        border-color: #272525;
+        background-color: #272525;
+
+        &:hover {
+          border-color: #ff2c33;
+          background-color: #ff2c33;
+        }
+      }
+
+      &-link {
+        color: #272525;
+        background-color: #ffffff;
+
+        &:hover {
+          color: #ff2c33;
+          border-color: #ff2c33;
+        }
+      }
+    }
+
+    &-social {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      display: none;
+
+      @include laptop {
+        display: flex;
+      }
+
+      &-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 auto;
+
+        &-image {
+          display: block;
+          max-width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+
+  &.active &__menu {
+    @include laptop {
+      opacity: 1;
+      pointer-events: all;
+    }
+  }
+
+  &__burger {
+    display: none;
+
+    @include laptop {
+      display: block;
+    }
+
+    &-button {
+      display: block;
+      width: 50px;
+      aspect-ratio: 1;
+      padding: 0;
+      border: none;
+      border-radius: 50px;
+      background: url(../assets/burger.svg) center / 20px no-repeat;
+      background-color: #ffffff;
+      cursor: pointer;
+    }
+  }
 }
