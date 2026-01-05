@@ -43,7 +43,7 @@
 
     &-inner {
       position: sticky;
-      top: 30px;
+      top: 0;
       left: 0;
       right: 0;
       padding: 30px;
@@ -61,7 +61,7 @@
     }
 
     &-wrapper {
-      max-height: calc(100dvh - 120px);
+      max-height: calc(100dvh - 60px);
       padding-right: 10px;
       overflow: auto;
       color: #f42d18;
@@ -75,7 +75,7 @@
     }
 
     &-title {
-      margin: 0 0 30px;
+      margin: 0 0 26px;
       font-weight: 600;
       font-size: 30px;
       line-height: 110%;
@@ -133,7 +133,7 @@
 
     &-spots {
       margin: 16px 0 0;
-      padding: 7px 10px;
+      padding: 6px 10px;
       font-weight: 400;
       font-size: 12px;
       text-align: center;
@@ -146,7 +146,7 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
-      margin: 30px 0 0;
+      margin: 26px 0 0;
 
       &-fieldset {
         margin: 0;
@@ -157,7 +157,7 @@
       &-input {
         display: inline-block;
         width: 100%;
-        padding: 10px 25px;
+        padding: 9px 25px;
         box-sizing: border-box;
         font-weight: 400;
         font-size: 14px;
@@ -191,7 +191,7 @@
           justify-content: space-between;
           gap: 10px;
           flex: 1 1 auto;
-          padding: 11px 25px;
+          padding: 8px 25px;
           border: 1px solid rgba(39, 37, 37, 0.25);
           border-radius: 25px;
 
@@ -266,7 +266,7 @@
       &-disclaimer {
         max-width: 254px;
         margin: 0 auto;
-        padding: 10px 0;
+        padding: 8px 0;
         font-weight: 400;
         font-size: 12px;
         text-align: center;
