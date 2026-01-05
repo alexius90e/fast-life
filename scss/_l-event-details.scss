@@ -47,14 +47,30 @@
       left: 0;
       right: 0;
       padding: 30px;
+      padding-right: 20px;
       border-radius: 20px;
       background-color: #ffffff;
+      overflow: hidden;
 
       @include laptop {
         position: static;
         max-width: 768px;
         margin: 0 auto;
         padding: 0;
+      }
+    }
+
+    &-wrapper {
+      max-height: calc(100dvh - 120px);
+      padding-right: 10px;
+      overflow: auto;
+      color: #f42d18;
+      scrollbar-color:  #f42d18 #ffffff;
+      scrollbar-width: thin;
+
+      @include laptop {
+        max-height: none;
+        padding-right: 0;
       }
     }
 

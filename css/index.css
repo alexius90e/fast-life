@@ -455,8 +455,10 @@ img {
   left: 0;
   right: 0;
   padding: 30px;
+  padding-right: 20px;
   border-radius: 20px;
   background-color: #ffffff;
+  overflow: hidden;
 }
 @media (max-width: 1024px) {
   .event-details__signup-inner {
@@ -464,6 +466,20 @@ img {
     max-width: 768px;
     margin: 0 auto;
     padding: 0;
+  }
+}
+.event-details__signup-wrapper {
+  max-height: calc(100dvh - 120px);
+  padding-right: 10px;
+  overflow: auto;
+  color: #f42d18;
+  scrollbar-color: #f42d18 #ffffff;
+  scrollbar-width: thin;
+}
+@media (max-width: 1024px) {
+  .event-details__signup-wrapper {
+    max-height: none;
+    padding-right: 0;
   }
 }
 .event-details__signup-title {
