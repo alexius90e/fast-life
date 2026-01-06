@@ -33,17 +33,23 @@
 
   &__wrapper {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: space-between;
     gap: 80px;
 
     @include desktop {
+      align-items: center;
       gap: 30px;
     }
   }
 
   &__logo {
     flex: 0 0 auto;
+    padding-bottom: 10px;
+
+    @include desktop {
+      padding-bottom: 0;
+    }
 
     &-link {
       &-image {
@@ -56,11 +62,15 @@
 
   &__menu {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: space-between;
     flex: 1 1 auto;
     gap: 30px;
     border-radius: 20px;
+
+    @include desktop {
+      align-items: center;
+    }
 
     @include laptop {
       position: absolute;
@@ -111,6 +121,11 @@
       flex-wrap: wrap;
       flex: 0 1 506px;
       gap: 8px 16px;
+      padding-bottom: 10px;
+
+      @include desktop {
+        padding-bottom: 0;
+      }
 
       @include laptop {
         flex: 0 1 auto;
